@@ -1,5 +1,5 @@
 // === Game Version ===
-export const GAME_VERSION = '2.555';
+export const GAME_VERSION = '2.556';
 
 // === Screen Dimensions ===
 export const SCREEN_WIDTH = 1280;

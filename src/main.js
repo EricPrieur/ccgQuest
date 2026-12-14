@@ -9912,7 +9912,7 @@ function drawMenu() {
   const dscW = 360, dscH = 60;
   const dscX = (SCREEN_WIDTH - dscW) / 2;
   drawStyledButton(dscX, btnY, dscW, dscH, '', () => {
-    window.open('https://discord.gg/XNNnp3c2GV', '_blank', 'noopener,noreferrer');
+    window.open('https://discord.gg/EHksNrXtpM', '_blank', 'noopener,noreferrer');
   }, 'banner', 18);
   {
     const dscHovered = hitTest(mouseX, mouseY, { x: dscX, y: btnY, w: dscW, h: dscH });
